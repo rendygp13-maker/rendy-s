@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - I Gede Rendy Gunawan Pratama</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- 14. Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">RG</div>
+            <div class="loader-spinner"></div>
+            <p class="loader-text">Loading Futuristic Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-accent">&lt;</span>Rendy<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#biodata" class="nav-link">Biodata</a></li>
+                <li class="nav-item"><a href="#hobi" class="nav-link">Hobi</a></li>
+                <li class="nav-item"><a href="#alasan" class="nav-link">Alasan</a></li>
+                <li class="nav-item"><a href="#cita-cita" class="nav-link">Cita-Cita</a></li>
+                <li class="nav-item"><a href="#galeri" class="nav-link">Galeri</a></li>
+                <li class="nav-item"><a href="#kontak" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- 1. HERO / HOME SECTION -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content reveal-up">
+                    <div class="badge-tag"><i class="fa-solid fa-code"></i> ENUM — No. 18</div>
+                    <h2 class="hero-subtitle">Halo, Saya</h2>
+                    <h1 class="hero-title">I Gede Rendy Gunawan Pratama</h1>
+                    <h3 class="hero-role"><span class="highlight">Rendy</span> | Mahasiswa Pendidikan Teknik Informatika</h3>
+                    <p class="hero-description">
+                        Saya adalah mahasiswa Pendidikan Teknik Informatika yang memiliki ketertarikan terhadap teknologi dan dunia digital. Saya ingin terus belajar, mengembangkan kemampuan, dan menciptakan sesuatu yang bermanfaat melalui teknologi.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#about" class="btn btn-primary"><i class="fa-solid fa-user"></i> Tentang Saya</a>
+                        <a href="#kontak" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Hubungi Saya</a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper reveal-zoom">
+                    <div class="image-frame">
+                        <!-- CATATAN: Ganti assets/profile.jpg dengan foto Anda -->
+                        <img src="assets/profile.jpg" alt="Foto Profile Rendy" class="profile-img" onerror="this.src='https://via.placeholder.com/400x500/0B2A66/DFFF00?text=Profile+Rendy'">
+                        <div class="glow-ring"></div>
+                        <div class="floating-tech tech-1"><i class="fa-brands fa-html5"></i></div>
+                        <div class="floating-tech tech-2"><i class="fa-brands fa-python"></i></div>
+                        <div class="floating-tech tech-3"><i class="fa-solid fa-microchip"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT ME SECTION -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-up">
+                    <h2 class="section-title">Tentang Saya</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="about-card glass-card reveal-up">
+                    <div class="about-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <div class="about-text">
+                        <p>
+                            Saya adalah <strong>I Gede Rendy Gunawan Pratama</strong>, biasa dipanggil <strong>Rendy</strong>. Saya berasal dari Desa Ban, Kecamatan Kubu, Kabupaten Karangasem. Saat ini saya menempuh pendidikan di Program Studi Pendidikan Teknik Informatika. Saya memiliki ketertarikan terhadap teknologi dan ingin terus mengembangkan kemampuan saya selama berada di dunia perkuliahan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. BIODATA SECTION -->
+        <section id="biodata" class="section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-up">
+                    <h2 class="section-title">Biodata Saya</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="biodata-grid">
+                    <div class="biodata-card glass-card reveal-stagger">
+                        <div class="bio-icon"><i class="fa-solid fa-id-card"></i></div>
+                        <div class="bio-details">
+                            <span class="bio-label">Nama Lengkap</span>
+                            <span class="bio-value">I Gede Rendy Gunawan Pratama</span>
+                        </div>
+                    </div>
+
+                    <div class="biodata-card glass-card reveal-stagger">
+                        <div class="bio-icon"><i class="fa-solid fa-signature"></i></div>
+                        <div class="bio-details">
+                            <span class="bio-label">Nama Panggilan</span>
+                            <span class="bio-value">Rendy</span>
+                        </div>
+                    </div>
+
+                    <div class="biodata-card glass-card reveal-stagger">
+                        <div class="bio-icon"><i class="fa-solid fa-hashtag"></i></div>
+                        <div class="bio-details">
+                            <span class="bio-label">NIM</span>
+                            <span class="bio-value">2615051026</span>
+                        </div>
+                    </div>
+
+                    <div class="biodata-card glass-card reveal-stagger">
+                        <div class="bio-icon"><i class="fa-solid fa-users-rectangle"></i></div>
+                        <div class="bio-details">
+                            <span class="bio-label">Kelompok / No. Urut</span>
+                            <span class="bio-value">ENUM / 18</span>
+                        </div>
+                    </div>
+
+                    <div class="biodata-card glass-card reveal-stagger">
+                        <div class="bio-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <div class="bio-details">
+                            <span class="bio-label">Alamat Asal</span>
+                            <span class="bio-value">Desa Ban, Kec. Kubu, Kab. Karangasem</span>
+                        </div>
+                    </div>
+
+                    <div class="biodata-card glass-card reveal-stagger">
+                        <div class="bio-icon"><i class="fa-solid fa-school"></i></div>
+                        <div class="bio-details">
+                            <span class="bio-label">Asal Sekolah</span>
+                            <span class="bio-value">SMA Negeri 1 Kubu</span>
+                        </div>
+                    </div>
+
+                    <div class="biodata-card glass-card reveal-stagger">
+                        <div class="bio-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="bio-details">
+                            <span class="bio-label">Program Studi</span>
+                            <span class="bio-value">Pendidikan Teknik Informatika</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. HOBI SECTION -->
+        <section id="hobi" class="section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-up">
+                    <h2 class="section-title">Hobi & Minat</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="hobby-wrapper">
+                    <div class="hobby-card glass-card reveal-up">
+                        <div class="hobby-header">
+                            <div class="hobby-icon">
+                                <i class="fa-solid fa-gamepad"></i>
+                            </div>
+                            <h3>🎮 Main Game</h3>
+                        </div>
+                        <p class="hobby-desc">
+                            Bermain game bukan sekadar hiburan bagi saya, melainkan juga sarana melatih logika, strategi, kerja sama tim, dan problem solving. Melalui game, saya juga semakin tertarik memahami bagaimana sistem, grafis, dan logika dalam dunia pemograman bekerja di balik layar.
+                        </p>
+                        <div class="hobby-tags">
+                            <span class="tag">Strategy</span>
+                            <span class="tag">Logic & Focus</span>
+                            <span class="tag">Teamwork</span>
+                            <span class="tag">Tech Exploration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ALASAN MEMILIH TEKNIK INFORMATIKA -->
+        <section id="alasan" class="section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-up">
+                    <h2 class="section-title">Mengapa Memilih Pendidikan Teknik Informatika?</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="alasan-intro glass-card reveal-up">
+                    <p>
+                        "Saya memilih Pendidikan Teknik Informatika karena saya suka dan tertarik dengan dunia teknologi. Saya ingin mempelajari lebih dalam tentang informatika, pemrograman, serta berbagai perkembangan teknologi yang dapat digunakan untuk membuat sesuatu yang bermanfaat."
+                    </p>
+                </div>
+
+                <div class="alasan-grid">
+                    <div class="alasan-card glass-card reveal-stagger">
+                        <div class="alasan-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h4>Tertarik dengan Teknologi</h4>
+                        <p>Rasa penasaran yang tinggi terhadap perkembangan inovasi digital dan perangkat lunak modern.</p>
+                    </div>
+
+                    <div class="alasan-card glass-card reveal-stagger">
+                        <div class="alasan-icon"><i class="fa-solid fa-rocket"></i></div>
+                        <h4>Ingin Mengembangkan Kemampuan</h4>
+                        <p>Berkomitmen untuk mengasah keahlian pemrograman, problem solving, dan berpikir analitis.</p>
+                    </div>
+
+                    <div class="alasan-card glass-card reveal-stagger">
+                        <div class="alasan-icon"><i class="fa-solid fa-globe"></i></div>
+                        <h4>Ingin Memahami Dunia Digital</h4>
+                        <p>Memahami ekosistem internet, keamanan informasi, dan aplikasi nyata teknologi di masyarakat.</p>
+                    </div>
+
+                    <div class="alasan-card glass-card reveal-stagger">
+                        <div class="alasan-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h4>Ingin Terus Belajar Hal Baru</h4>
+                        <p>Siap beradaptasi dengan tren teknologi masa depan yang senantiasa berkembang pesat.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. CITA-CITA SECTION -->
+        <section id="cita-cita" class="section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-up">
+                    <h2 class="section-title">Cita-Cita Saya</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="target-main glass-card reveal-up">
+                    <div class="target-badge"><i class="fa-solid fa-lightbulb"></i> Impian Utama</div>
+                    <h3 class="target-title">PENGUSAHA</h3>
+                    <p class="target-desc">
+                        "Saya memiliki cita-cita menjadi seorang pengusaha. Saya ingin membangun usaha sendiri, menciptakan peluang, dan memanfaatkan teknologi sebagai salah satu sarana untuk mengembangkan bisnis di masa depan."
+                    </p>
+                </div>
+
+                <div class="roadmap-wrapper">
+                    <h3 class="roadmap-heading reveal-up">Target & Roadmap Masa Depan</h3>
+                    <div class="roadmap-timeline">
+                        <div class="timeline-item reveal-stagger">
+                            <div class="timeline-dot">1</div>
+                            <div class="timeline-content glass-card">
+                                <h4>Mengembangkan Kemampuan Teknologi</h4>
+                                <p>Menguasai skill mendasar hingga tingkat lanjut dalam bidang informatika dan pengembangan software.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item reveal-stagger">
+                            <div class="timeline-dot">2</div>
+                            <div class="timeline-content glass-card">
+                                <h4>Memiliki Pengalaman Berwirausaha</h4>
+                                <p>Aktif dalam kegiatan kewirausahaan mahasiswa, proyek kolaboratif, dan bisnis skala kecil.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item reveal-stagger">
+                            <div class="timeline-dot">3</div>
+                            <div class="timeline-content glass-card">
+                                <h4>Membangun Bisnis Sendiri</h4>
+                                <p>Mendirikan usaha berbasis produk digital atau layanan teknologi terintegrasi.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item reveal-stagger">
+                            <div class="timeline-dot">4</div>
+                            <div class="timeline-content glass-card">
+                                <h4>Memanfaatkan Teknologi dalam Bisnis</h4>
+                                <p>Mengoptimalkan otomatisasi, data analitik, dan pemasaran digital untuk menskalakan lini bisnis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. GALERI SECTION -->
+        <section id="galeri" class="section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-up">
+                    <h2 class="section-title">Galeri Saya</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- CATATAN: Ganti assets/gallery1.jpg, gallery2.jpg, gallery3.jpg dengan foto Anda -->
+                    <div class="gallery-item glass-card reveal-stagger" onclick="openLightbox('assets/gallery1.jpg', 'Kegiatan / Foto Saya')">
+                        <div class="gallery-img-box">
+                            <img src="assets/gallery1.jpg" alt="Kegiatan Saya" class="gallery-img" onerror="this.src='https://via.placeholder.com/600x400/0B2A66/DFFF00?text=Kegiatan+/+Foto+Saya'">
+                            <div class="gallery-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                <span>Perbesar Foto</span>
+                            </div>
+                        </div>
+                        <div class="gallery-caption">
+                            <h4>Kegiatan / Foto Saya</h4>
+                            <p>Dokumentasi aktivitas personal dan akademik</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item glass-card reveal-stagger" onclick="openLightbox('assets/gallery2.jpg', 'Kegiatan Bersama')">
+                        <div class="gallery-img-box">
+                            <img src="assets/gallery2.jpg" alt="Kegiatan Bersama" class="gallery-img" onerror="this.src='https://via.placeholder.com/600x400/0B2A66/DFFF00?text=Kegiatan+Bersama'">
+                            <div class="gallery-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                <span>Perbesar Foto</span>
+                            </div>
+                        </div>
+                        <div class="gallery-caption">
+                            <h4>Kegiatan Bersama</h4>
+                            <p>Kebersamaan dan kolaborasi kelompok ENUM</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item glass-card reveal-stagger" onclick="openLightbox('assets/gallery3.jpg', 'Moment Berkesan')">
+                        <div class="gallery-img-box">
+                            <img src="assets/gallery3.jpg" alt="Moment Berkesan" class="gallery-img" onerror="this.src='https://via.placeholder.com/600x400/0B2A66/DFFF00?text=Moment+Berkesan'">
+                            <div class="gallery-overlay">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                <span>Perbesar Foto</span>
+                            </div>
+                        </div>
+                        <div class="gallery-caption">
+                            <h4>Moment Berkesan</h4>
+                            <p>Pengalaman berharga di masa perkuliahan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LIGHTBOX MODAL -->
+        <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+            <span class="lightbox-close">&times;</span>
+            <img class="lightbox-content" id="lightbox-img">
+            <div id="lightbox-caption"></div>
+        </div>
+
+        <!-- 8. KONTAK SECTION -->
+        <section id="kontak" class="section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-up">
+                    <h2 class="section-title">Mari Terhubung</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="contact-wrapper glass-card reveal-up">
+                    <p class="contact-subtitle">Jangan ragu untuk menghubungi atau terhubung dengan saya melalui media sosial di bawah ini:</p>
+                    
+                    <div class="social-grid">
+                        <!-- Instagram Link -->
+                        <a href="https://www.instagram.com/rendy.gunawan13?igsh=MWxjbWc4MzN6MTBveA==" target="_blank" rel="noopener noreferrer" class="social-card reveal-stagger">
+                            <div class="social-icon instagram"><i class="fa-brands fa-instagram"></i></div>
+                            <div class="social-info">
+                                <span>Instagram</span>
+                                <strong>@rendy.gunawan13</strong>
+                            </div>
+                        </a>
+
+                        <!-- Linktree Link -->
+                        <a href="https://linktr.ee/rendygp13" target="_blank" rel="noopener noreferrer" class="social-card reveal-stagger">
+                            <div class="social-icon linktree"><i class="fa-solid fa-link"></i></div>
+                            <div class="social-info">
+                                <span>Linktree / Socials</span>
+                                <strong>linktr.ee/rendygp13</strong>
+                            </div>
+                        </a>
+
+                        <!-- Email Link -->
+                        <a href="mailto:rendygp13@gmail.com" class="social-card reveal-stagger">
+                            <div class="social-icon email"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="social-info">
+                                <span>Email</span>
+                                <strong>rendygp13@gmail.com</strong>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="email-btn-wrapper">
+                        <a href="mailto:rendygp13@gmail.com" class="btn btn-primary btn-glow">
+                            <i class="fa-solid fa-paper-plane"></i> Kirim Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 12. BACK TO TOP BUTTON -->
+    <a href="#home" id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- 16. FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>I Gede Rendy Gunawan Pratama</h3>
+                <p>Pendidikan Teknik Informatika | Kelompok ENUM — No. Urut 18</p>
+            </div>
+            
+            <p class="footer-tagline">"Boundless Together, Stronger Forever"</p>
+
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/rendy.gunawan13?igsh=MWxjbWc4MzN6MTBveA==" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://linktr.ee/rendygp13" target="_blank" aria-label="Linktree"><i class="fa-solid fa-link"></i></a>
+                <a href="mailto:rendygp13@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+
+            <p class="footer-copyright">
+                &copy; 2026 I Gede Rendy Gunawan Pratama. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
